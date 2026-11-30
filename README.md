@@ -9,11 +9,11 @@
 
 ## 📌 Resumen Ejecutivo del Proyecto
 
-**Taranis Black** es una empresa referente en América Latina en mobiliario corporativo de alta performance y ergonomía activa (sillas *ErgoPro*, escritorios eléctricos elevables *SmartDesk* y cabinas acústicas *Silence*). Cuenta con una facturación anual de **USD 48 millones**, 280 colaboradores y un crecimiento sostenido superior al **35% anual**.
+**Taranis Black** es una empresa referente en América Latina en mobiliario corporativo de alta performance y ergonomía activa (sillas *ErgoPro*, escritorios eléctricos elevables *SmartDesk* y cabinas acústicas *Silence*). Cuenta con una facturación anual de **USD 48,5 millones**, 280 colaboradores y un crecimiento sostenido superior al **35% anual**.
 
 A pesar de su éxito comercial, la compañía enfrenta un cuello de botella crítico:
-- El equipo de ventas B2B (15 ejecutivos entre SDRs, Account Executives y Gerentes) pierde más del **40% de su jornada semanal** (16 horas/persona) en tareas manuales y burocráticas: transcripción al CRM, investigación dispersa y redacción de correos genéricos.
-- Propuestas de alto valor (pipeline activo de **USD 3,84 millones**) se traban recurrentemente por 5 objeciones comerciales: precio frente a competidores baratos, presupuestos congelados por CFOs, inercia con proveedores históricos, plazos logísticos y dudas sobre personalización estética.
+- El equipo del piloto comercial B2B (15 ejecutivos entre SDRs, Account Executives y Gerentes, dentro de los 38 activos del área Comercial B2B) pierde más del **40% de su jornada semanal** (16 horas/persona) en tareas manuales y burocráticas: transcripción al CRM, investigación dispersa y redacción de correos genéricos.
+- Propuestas de alto valor (pipeline activo de **USD 4,69 millones** en 20 prospectos) se traban recurrentemente por 5 objeciones comerciales: precio frente a competidores baratos, presupuestos congelados por CFOs, inercia con proveedores históricos, plazos logísticos y dudas sobre personalización estética.
 
 ### Solución Implementada con Inteligencia Artificial
 Diseñamos e implementamos una arquitectura integral de IA que combina:

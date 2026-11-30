@@ -2,7 +2,7 @@
 
 > **Empresa:** Taranis Black  
 > **Base de Datos:** `02_Prospectos_B2B_Comercial.xlsx` (Hoja: `Prospectos_pendientes_CRM`)  
-> **Total Oportunidades en Pipeline:** USD 3.842.150  
+> **Total Oportunidades en Pipeline:** USD 4.693.630  
 > **Ruta:** Ruta 1 — Evidencias de Aplicación Práctica en Gestión Comercial
 
 ---
@@ -22,8 +22,8 @@ La base de datos del CRM contiene 20 oportunidades corporativas de alto valor es
 | **#1048** | Rede Orion Educação | EdTech (420 emp.) | Letícia Mendonça (Administrativa) | $113.400 | Presupuesto (espera consejo bimestral) | **78/100** | Plazo con carencia de 60 días para primer pago vía boleto. |
 | **#1049** | Nexo Consultoria | Consultoría (70 emp.) | Guilherme Boulos Jr. (Director) | $139.600 | Plazo / Flete fraccionado | **87/100** | Entrega en dos ventanas con flete CIF unificado bonificado. |
 | **#1050** | Atlas Manufatura | Industria (580 emp.) | Eng. Marcelo Tavares (EHS) | $224.100 | Proveedor actual homologado | **94/100** | Dictamen pericial NR-17 de ABERGO para mitigar pasivos sindicales. |
-| **#1051** | Soluções Verticais TI | TI / Cloud (95 emp.) | Beatriz Lins (Head People) | $89.550 | Presupuesto semestral limitado | **83/100** | Facturación extendida a 90 días + cálculo de ahorro en licencias. |
-| **#1052** | Grupo Horizon | Ingeniería (210 emp.) | Eng. Paulo Guedes (Compras) | $148.000 | Precio / Solicita accesorios gratis | **89/100** | Bonificación de soporte articulado DualArm en cierre por volumen. |
+| **#1051** | Solaris Energia Sustentável | Energía solar (130 emp.) | Vanessa Kuhlmann (Personas y Cultura) | $213.500 | Customización / ESG (sello sostenible) | **83/100** | Envío de certificado de madera sostenible FSC e informe ambiental. |
+| **#1052** | Apex Capital Gestão | Asset Management (90 emp.) | Bernardo Rezende (COO) | $160.700 | Precio / Solicita soportes DualArm gratis | **89/100** | Bonificación de soporte articulado DualArm en cierre por volumen. |
 | **#1053** | Hub Criativo | Publicidad (50 emp.) | Bia Arantes (Producción) | $96.000 | Presupuesto (pide 6 cuotas) | **80/100** | Aprobación de crédito vía financiera aliada en 6x sin intereses. |
 | **#1054** | MetaData IA | IA / Datos (150 emp.) | Dr. Thiago Ferraz (CTO) | $182.500 | Proveedor chino 35% más barato | **91/100** | Demostración de reposición a los 14 meses y carencia de soporte local. |
 | **#1055** | OmniVarejo E-commerce | E-commerce (480 emp.) | Danilo Castro (Atención) | $141.750 | Precio (pide ErgoPro < $1.500) | **84/100** | Oferta de línea ErgoPro Core ($1.890) con descuento de lote por 75u. |
